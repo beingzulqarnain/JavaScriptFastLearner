@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class_16_JavaScript_Course</title>
+</head>
+<body>
+     <h1 id="title" class="heading">
+        Hello JavaScript
+    </h1>
+
+    <button onclick="addStyle()">Add Class</button>
+
+    <button onclick="removeStyle()">Remove Class</button>
+
+    <button onclick="toggleStyle()">Toggle Class</button>
+
+    <script>
+
+        const title = document.getElementById("title");
+
+        // Add Class
+        const addStyle = () => {
+            title.classList.add("active", "bold");
+        };
+
+        // Remove Class
+        const removeStyle = () => {
+            title.classList.remove("active", "bold");
+        };
+
+        // Toggle Class
+        const toggleStyle = () => {
+            title.classList.toggle("active");
+        };
+
+    </script>
+</body>
+</html>
