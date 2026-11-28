@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Project</title>
+    <script>
+      const changeCardStyle = (btn) => {
+         const card = document.getElementById('card')
+
+         if (btn === 'background') {
+                card.style.backgroundColor = 'red';
+            }
+            else if (btn === 'border') {
+                card.style.border = '24px solid black';
+            }
+            else if (btn === 'radius') {
+                card.style.borderRadius = '20px';
+            }
+      }
+
+      // const changeBorder = () => {
+      //   const card = document.getElementById('card')
+      //    card.style.border = '24px solid black';
+      // }
+
+      // const changeBorderRadius = () => {
+      //   const card = document.getElementById('card')
+      //    card.style.borderRadius = '20px';
+      // }
+    </script>
+    
+    <style>
+      body{
+        background-color: #ddd;
+      }
+
+      #card{
+        text-align: center;
+        width: 360px;
+        height: 300px;
+        background-color: white;
+        margin-bottom: 10px;
+        
+      }
+
+       button{
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="page">
+      <h1>Mini Project</h1>
+      <div id="card"></div>
+       <button onclick="changeCardStyle('background')">Add BackgroundColor</button>
+       <button onclick="changeCardStyle('border')">Add BorderRadius</button>
+       <button onclick="changeCardStyle('radius')">Add Border</button>
+     </div>
+
+  </body>
+</html>
