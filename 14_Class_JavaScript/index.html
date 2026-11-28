@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class_14_DOM In JavaScript</title>
+  <script>
+    const getValue = (e)=>{
+      e.preventDefault();
+      const Inputfullname = document.getElementById('fullname');
+      const Inputemail = document.getElementById('email');
+      const Inputpassword = document.getElementById('password');
+      const Inputmobile = document.getElementById('mobile');
+
+      console.log(Inputfullname.value);
+      console.log(Inputemail.value);
+      console.log(Inputpassword.value);
+      console.log(Inputmobile.value);
+      
+      
+      
+    }
+  </script>
+</head>
+<body>
+  
+    <h1>Code thread</h1>
+        <form onsubmit="getValue(event)">
+          <input  placeholder="Enter your name" id="fullname"/><br>
+          <input  placeholder="Enter your email" id="email"/><br>
+          <input  placeholder="Enter your password" id="password"/><br>
+          <input  placeholder="Enter your mobile" id="mobile"/><br><br>
+          <button>submit</button>
+        </form>
+
+</body>
+</html>
