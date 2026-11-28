@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E.targart In JavaScript</title>
+    <script>
+        const login = (e) =>{
+         e.preventDefault();
+         const form = e.target;
+         console.log(form.elements.username); 
+        //   console.log(form[0].value);
+        //   console.log(form[1].value);
+          
+         
+        }
+    </script>
+</head>
+<body>
+    <form onsubmit="login(event)">
+        <input type="text" name="username" id="username" placeholder="Enter your name">
+        <input type="password" name="password" id="password">
+        <button>Login</button>
+    </form>
+</body>
+</html>
